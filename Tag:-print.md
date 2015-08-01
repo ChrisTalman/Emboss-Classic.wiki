@@ -1,4 +1,4 @@
-The `print` keyword outputs the value of an [expression](./Expressions).
+The `print` tag outputs the value of an [expression](./Expressions).
 
 ### Example
 ```JavaScript
