@@ -69,7 +69,7 @@ Precompiled template scripts will automatically integrate themselves into Emboss
 In order to retrieve a precompiled template included in a precompiled template script, simply call `Emboss.getPrecompiledTemplate()`. It expects its first argument to be the ID of the template you wish to retrieve.
 
 ```JavaScript
-document.body.innerHTML = Emboss.render(Emboss.getPrecompiledTemplate('precompiledTemplate'), {message: 'This template was precompiled!'});
+document.body.innerHTML = Emboss.render(Emboss.getPrecompiledTemplate('template1'));
 ```
 
 ### How does it work?
