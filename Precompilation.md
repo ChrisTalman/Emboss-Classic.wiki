@@ -3,21 +3,21 @@ Precompilation is a means by which the use of templates can be made faster. This
 There are two means by which a template can be precompiled.
 
 ### Individual Precompilation
-Templates may be individually precompiled using `Emboss.precompile()`.
+Templates may be individually precompiled using `Emboss.compile()`.
 
 ```JavaScript
-var precompiledTemplate = Emboss.precompile(document.getElementById('template'));
+var precompiledTemplate = Emboss.compile(document.getElementById('template'));
 ```
 
 The method expects one argument, being the source of a template. You can provide a [HTML `<script>` element](https://developer.mozilla.org/en/docs/Web/HTML/Element/script) containing a template source. Alternatively, you can provide a string representing a template source.
 
 ```JavaScript
-var precompiledTemplate = Emboss.precompile('{{print message}}');
+var precompiledTemplate = Emboss.compile('{{print message}}');
 ```
 
-The method will return a precompiled template in the form of an anonymous function.
+The method will return a compiled template in the form of an anonymous function.
 
-The `Emboss.render()` method accepts a precompiled template as its first argument. Its second argument is data in the form of an object.
+The `Emboss.render()` method accepts a compiled template as its first argument. Its second argument is data in the form of an object.
 
 ```JavaScript
 var compiledTemplate = Emboss.render(precompiledTemplate, {message: 'This template was precompiled!'});
@@ -62,7 +62,7 @@ In order to use `precompiledTemplates.js`, simply include it in your webpage as 
 <script type="application/javascript" src="./js/precompiledTemplates.js"></script>
 ```
 
-You can have as many of these precompiled template files included in your page as you wish.
+You can have as many of these precompiled template files included in your webpage as you wish.
 
 Precompiled template scripts will automatically integrate themselves into Emboss.
 
