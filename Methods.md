@@ -4,7 +4,7 @@ Several methods allow you to interface with Emboss.
 `Emboss.compile()` compiles a template. See the [Precompilation page](./Precompilation) for more details.
 
 ```JavaScript
-var precompiledTemplate = Emboss.precompile(templateSource);
+var compiledTemplate = Emboss.compile(templateSource);
 ```
 
 ### Emboss.bulkPrecompile()
