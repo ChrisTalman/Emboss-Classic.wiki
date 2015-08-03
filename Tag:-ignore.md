@@ -1,14 +1,17 @@
 The `ignore` tag prevents its contents from being output.
 
 ### Example
-```JavaScript
+```HTML
+<h1>Title</h1>
 {{ignore}}
 	{{print thisWillBeIgnored}}
 {{/ignore}}
+</h2>Subtitle</h2>
 ```
-The previous template would output the following - nothing.
+The previous template would output the following.
 ```HTML
-
+Title
+Subtitle
 ```
 
 ### Caution
