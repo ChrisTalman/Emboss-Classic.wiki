@@ -21,7 +21,7 @@ var precompiledTemplate = Emboss.getPrecompiledTemplate('templateID');
 ```
 
 ### Emboss.render()
-`Emboss.render()` renders a template.
+`Emboss.render()` renders a template. To 'render' a template is to generate its output. In other words, this is the outputted HTML.
 
 Its first argument can either be a compiled template or a template source. Compiled templates can be attained through `Emboss.compile()` or `Emboss.getPrecompiledTemplate()`.
 
