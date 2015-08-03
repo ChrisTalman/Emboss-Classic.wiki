@@ -17,7 +17,7 @@ Below is a simple example of an Emboss template in use. We will step through the
 			window.onload = function()
 			{
 				var templateData = {title: 'This Is A Title', subtitle: 'This is a subtitle!'};
-				document.body.innerHTML = Emboss.compile(document.getElementById('template1'), templateData);
+				document.body.innerHTML = Emboss.render(document.getElementById('template1'), templateData);
 			};
 		</script>
 	</head>
@@ -49,25 +49,25 @@ If tags output their contents if their condition is considered by JavaScript to 
 
 Print tags output a value. Here, the two print tags will output the values of the title and subtitle variables.
 
-Now, the template needs to be compiled.
+Now, the template needs to be rendered. In other words, we want to get the outputted HTML from the template source combined with the template data.
 
 ```HTML
 <script type="application/javascript">
 	window.onload = function()
 	{
 		var templateData = {title: 'This Is A Title', subtitle: 'This is a subtitle!'};
-		document.body.innerHTML = Emboss.compile(document.getElementById('template1'), templateData);
+		document.body.innerHTML = Emboss.render(document.getElementById('template1'), templateData);
 	};
 </script>
 ```
 
 Once the page is loaded, we define some data in an object.
 
-We provide the template, and the data object, to Emboss.compile().
+We provide the template, and the data object, to `Emboss.render()`.
 
-Emboss will compile the template, and then return the output.
+Emboss will render the template, and then return the output.
 
-The page’s body tag is set to the output of the template compilation. The user will see the following in their page.
+The page’s body tag is set to the output of the template render. The user will see the following in their page.
 
 ```HTML
 This Is A Title
