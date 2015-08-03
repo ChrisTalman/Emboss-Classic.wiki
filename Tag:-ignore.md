@@ -6,6 +6,10 @@ The `ignore` tag prevents its contents from being output.
 	{{print thisWillBeIgnored}}
 {{/ignore}}
 ```
+The previous template would output the following - nothing.
+```HTML
+
+```
 
 ### Caution
 `ignore` blocks cannot contain other `ignore` tags.
