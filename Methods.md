@@ -1,7 +1,7 @@
 Several methods allow you to interface with Emboss.
 
-### Emboss.precompile()
-`Emboss.precompile()` precompiles a template. See the [Precompilation page](./Precompilation) for more details.
+### Emboss.compile()
+`Emboss.compile()` compiles a template. See the [Precompilation page](./Precompilation) for more details.
 
 ```JavaScript
 var precompiledTemplate = Emboss.precompile(templateSource);
@@ -21,17 +21,12 @@ var precompiledTemplate = Emboss.getPrecompiledTemplate('templateID');
 ```
 
 ### Emboss.render()
-`Emboss.render()` renders a precompiled template. See the [Precompilation page](./Precompilation) for more details.
+`Emboss.render()` renders a template.
+
+Its first argument can either be a compiled template or a template source. Compiled templates can be attained through `Emboss.compile()` or `Emboss.getPrecompiledTemplate()`.
+
+It expects its second argument, if defined, to be an object containing data for the template. This argument is optional.
 
 ```JavaScript
-var compiledTemplate = Emboss.render(precompiledTemplate, {message: 'Hello World!'});
-document.body.innerHTML = compiledTemplate;
-```
-
-### Emboss.compile()
-`Emboss.compile()` compiles a template.
-
-```JavaScript
-var compiledTemplate = Emboss.compile(template, {message: 'Hello World!'});
-document.body.innerHTML = compiledTemplate;
+document.body.innerHTML = Emboss.render(template, {message: 'Hello World!'});
 ```
