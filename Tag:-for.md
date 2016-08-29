@@ -1,6 +1,6 @@
 The `for` tag allows use of any kind of JavaScript `for` statement.
 
-While the [`each` tag](./Each) is appropriate in most cases, the `for` tag allows greater autonomy in cases where greater complexity is required.
+While the [`each` tag](./Tag:-Each) is appropriate in most cases, the `for` tag allows greater autonomy in cases where greater complexity is required.
 
 ### Syntax
 ```HTML
