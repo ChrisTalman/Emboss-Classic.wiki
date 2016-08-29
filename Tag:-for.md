@@ -1,53 +1,36 @@
-The `for` tag iterates over an array.
+The `for` tag allows use of any kind of JavaScript `for` statement.
+
+While the [`each` tag](./Each) is appropriate in most cases, the `for` tag allows greater autonomy in cases where greater complexity is required.
 
 ### Syntax
 ```HTML
-{{for itemIdentifier in arrayExpression}}
-	contents
-{{/for}}
-```
-Optionally, the index of the current iteration may be made accessible.
-```HTML
-{{for itemIdentifier in arrayExpression count countIdentifier}}
+{{for expression}}
 	contents
 {{/for}}
 ```
 
-`itemIdentifier` and `countIdentifier` must both be basic identifiers. Basic identifiers must begin with a letter of the alphabet or an underscore. The remaining characters must be alphanumeric or an underscore.
-
-### Example
+### Example: For Statement
 ```HTML
-<ul>
-{{for item in array}}
-	<li>{{print item}}</li>
-{{/for}}
-</ul>
-```
-
-Given data with an `array` variable with the value of `['Item 1', 'Item 2', 'Item 3']`, the following would be output.
-
-```HTML
-Item 1
-Item 2
-Item 3
-```
-
-### Count Example
-```JavaScript
-{{for item in array count count}}
-	{{print item}} (Index in array: {{print count}})
+{{for i = 0; i < 3; i++}}
+	{{print i}}
 {{/for}}
 ```
-
-Given data with an `array` variable with the value of `['Item 1', 'Item 2', 'Item 3']`, the following would be output.
-
+This would output the following.
 ```HTML
-Item 1 (Index in array: 0)
-Item 2 (Index in array: 1)
-Item 3 (Index in array: 2)
+0
+1
+2
 ```
 
-### Scope Warning
-It is important to note that Emboss incorporates standard JavaScript scoping. In other words, `itemIdentifier` and `countIdentifier` will be accessible by other tags in the template after the `for` tag has completed its iterations.
-
-As always in JavaScript, be aware of your scope and make efforts to avoid conflicts.
+### Example: For Of Statement
+```HTML
+{{for i of array}}
+	{{print i}}
+{{/for}}
+```
+This would output the following given data object `{array: ['a', 'b', 'c']}`.
+```HTML
+a
+b
+c
+```
